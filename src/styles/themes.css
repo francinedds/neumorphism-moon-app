@@ -1,0 +1,17 @@
+/* Light theme (default) */
+.theme-light {
+    --bg-color: #e0e0e0;
+    --text-color: #111;
+    --surface-color: #e0e0e0;
+    --shadow-light: 8px 8px 16px #bebebe;
+    --shadow-dark: -8px -8px 16px #ffffff;
+  }
+  
+  /* Dark theme */
+  .theme-dark {
+    --bg-color: #1e1e1e;
+    --text-color: #fff;
+    --surface-color: #1e1e1e;
+    --shadow-light: 8px 8px 16px #141414;
+    --shadow-dark: -8px -8px 16px #2a2a2a;
+  }
